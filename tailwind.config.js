@@ -1,1 +1,8 @@
-module.exports = { content: ['./src/**/*.{js,ts,jsx,tsx,mdx}'], theme: { extend: { colors: { brand: { 50:'#f0faf6',100:'#d8f3e8',500:'#2e9a81',600:'#1e7d68',700:'#196553',800:'#175143' } } } }, plugins: [] }
+/** @type {import('tailwindcss').Config} */
+module.exports = {
+  content: ['./src/**/*.{js,ts,jsx,tsx,mdx}'],
+  theme: {
+    extend: {}
+  },
+  plugins: []
+}
